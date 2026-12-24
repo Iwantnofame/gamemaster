@@ -1,0 +1,30 @@
+# Software Information
+display_name = "Hartung Game Master"
+corename = "gmaster"
+authors = "Yuri Verbowski"
+license = "GPLv2"
+categories = "Emulator"
+supported_extensions = "bin|rom|zip"
+display_version = "v0.1"
+
+# Hardware Information
+manufacturer = "Hartung"
+systemname = "Game Master"
+systemid = "gmaster"
+
+# Libretro Features
+supports_no_game = "false"
+database = "false"
+savestate = "true"
+cheats = "false"
+input_descriptors = "true"
+memory_descriptors = "false"
+libretro_saves = "true"
+core_options = "true"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+disk_control = "false"
+is_experimental = "true"
+
+description = "Emulator for the Hartung Game Master handheld system."
